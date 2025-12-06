@@ -50,22 +50,23 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCH97CBvCJX1yqhblvu22IAK1huI2uUo-Y',
-    appId: '1:638577198948:web:faa9c4b5121f60f6289c71',
-    messagingSenderId: '638577198948',
-    projectId: 'inn-92030396-9cfdb',
-    authDomain: 'inn-92030396-9cfdb.firebaseapp.com',
-    databaseURL: 'https://inn-92030396-9cfdb-default-rtdb.firebaseio.com',
-    storageBucket: 'inn-92030396-9cfdb.firebasestorage.app',
+    apiKey: 'AIzaSyA1EE_boQdH3OUwN1aKvi-plgSDmpxTssc',
+    appId: '1:800182636960:web:2ab8285059f5567c6294c5',
+    messagingSenderId: '800182636960',
+    projectId: 'inn-fb',
+    authDomain: 'inn-fb.firebaseapp.com',
+    databaseURL: 'https://inn-fb-default-rtdb.firebaseio.com',
+    storageBucket: 'inn-fb.firebasestorage.app',
+    measurementId: 'G-DQ9Z4800YJ',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAUDJ9FhKoCmpO7FhVpUoO5Avt_INJUAvw',
-    appId: '1:638577198948:android:36f22f33367e56b6289c71',
-    messagingSenderId: '638577198948',
-    projectId: 'inn-92030396-9cfdb',
-    databaseURL: 'https://inn-92030396-9cfdb-default-rtdb.firebaseio.com',
-    storageBucket: 'inn-92030396-9cfdb.firebasestorage.app',
+    apiKey: 'AIzaSyBw8I6--ge1ob55cD3lwG_0pJs5glHj0M4',
+    appId: '1:800182636960:android:4f4d22af615a18ca6294c5',
+    messagingSenderId: '800182636960',
+    projectId: 'inn-fb',
+    databaseURL: 'https://inn-fb-default-rtdb.firebaseio.com',
+    storageBucket: 'inn-fb.firebasestorage.app',
   );
 
 }

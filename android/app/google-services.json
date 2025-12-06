@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "638577198948",
+    "firebase_url": "https://inn-92030396-9cfdb-default-rtdb.firebaseio.com",
+    "project_id": "inn-92030396-9cfdb",
+    "storage_bucket": "inn-92030396-9cfdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638577198948:android:36f22f33367e56b6289c71",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUDJ9FhKoCmpO7FhVpUoO5Avt_INJUAvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

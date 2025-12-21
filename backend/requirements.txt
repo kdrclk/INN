@@ -1,5 +1,7 @@
 paho-mqtt
+requests
 firebase-admin
+meshtastic
 requests
 python-dotenv
 pycryptodome
